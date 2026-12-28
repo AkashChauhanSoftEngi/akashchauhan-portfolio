@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Akash Chauhan — AI/ML Engineer &amp; NLP Educator</title>
-<meta name="description" content="AI/ML &amp; NLP Engineer with 7 years teaching Computer Science and a decade in NLP. Six production RAG/ML systems shipped in 2026, each documented and deployed.">
-<meta property="og:title" content="Akash Chauhan — AI/ML Engineer &amp; NLP Educator">
-<meta property="og:description" content="Ten years in NLP. Seven teaching it. Six systems shipped in 2026.">
+<title>Akash Chauhan | Assistant Professor, AI/ML &amp; NLP</title>
+<meta name="description" content="Assistant Professor (CSE) with 7+ years of teaching and 4+ years of software engineering experience. Six AI/ML and NLP portfolio projects in 2026, including RAG applications with live demos. Completed IBM Data Science and IIT Roorkee AI and Deep Learning certifications.">
+<meta property="og:title" content="Akash Chauhan | Assistant Professor, AI/ML &amp; NLP">
+<meta property="og:description" content="Assistant Professor building RAG and NLP applications. 7+ years teaching, 4+ years in software engineering. Six AI/ML projects in 2026.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314213D'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23F7F6F2' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E">
 <style>
@@ -52,8 +52,17 @@
   .btn-outline{color:var(--navy)}
   .btn-outline:hover{background:var(--navy);color:var(--paper)}
 
+  /* FEATURED CERT BANNER (Just after hero) */
+  .featured-cert-section{padding:10px 0 30px;border-bottom:1px solid var(--line)}
+  .cert-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:6px;padding:22px 24px}
+  .cert-card h4{margin:0 0 6px;font-size:17px;color:var(--navy)}
+  .cert-card p{font-size:14px;color:#3a3f4a;margin:0 0 14px}
+  .sub-certs-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .sub-tag{font-family:var(--mono);font-size:11px;background:#F1EFE9;border:1px solid var(--line);padding:4px 8px;border-radius:4px;color:#3a3f4a}
+  .cert-link{display:inline-block;font-size:12.5px;color:var(--amber);text-decoration:underline;font-weight:600}
+
   /* TIMELINE — signature element */
-  .timeline-section{padding:20px 0 56px;border-bottom:1px solid var(--line)}
+  .timeline-section{padding:36px 0 56px;border-bottom:1px solid var(--line)}
   .timeline-label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:22px}
   .timeline{display:flex;flex-direction:column;border-left:2px solid var(--line);margin-left:6px}
   .tl-item{position:relative;padding:0 0 26px 26px}
@@ -100,22 +109,23 @@
   .list-item .t{font-weight:600;font-size:14.5px}
   .list-item .s{font-size:13.5px;color:var(--muted)}
 
+  .publication-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin-bottom:12px}
+  .publication-card .pub-title{font-weight:600;font-size:14.5px;color:var(--navy);margin-bottom:4px}
+  .publication-card .pub-venue{font-size:13px;color:var(--muted)}
+  .scholar-btn-wrap{margin-top:20px}
+  .btn-scholar{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12.5px;padding:9px 16px;border-radius:4px;text-decoration:none;background:var(--navy);color:var(--paper);border:1px solid var(--navy);transition:background .15s ease}
+  .btn-scholar:hover{background:#1e2e56}
+
   footer{padding:48px 0 60px;text-align:center}
   footer .name{font-family:var(--serif);font-size:22px;margin-bottom:8px}
   footer .sub{font-size:13.5px;color:var(--muted);margin-bottom:20px}
   footer .hero-links{justify-content:center}
   .fine{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-top:30px}
 
-  /* SCROLL REVEAL — progressive enhancement only.
-     Content is visible by default; the hidden starting state is applied
-     ONLY once a synchronous head script confirms JS + IntersectionObserver
-     support, so a JS failure or unsupported browser never hides content. */
   html.js-reveal .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease}
   html.js-reveal .reveal.in-view{opacity:1;transform:none}
 </style>
 <script>
-  // Synchronous, runs before body paints. Only opts into the hidden
-  // starting state if we're confident we can also reveal it again.
   (function () {
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('js-reveal');
@@ -139,9 +149,21 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">AI/ML Engineer &middot; NLP Engineer &middot; Assistant Professor, CSE</p>
-    <h1>Ten years in NLP.<br>Seven <em>teaching</em> it.<br>Six systems <em>shipped</em> in 2026.</h1>
-    <p class="hero-sub">I've been building language systems since an IBM NLP internship in 2011 — spell-correction algorithms, edit distance, retrieval. Years of backend engineering — Java, Spring, REST APIs — across Japan and India followed. Today I teach NLP &amp; Computer Vision as an Assistant Professor, and in 2026 I went back to hands-on building: six production AI/ML systems, each shipped as a live app, not a notebook.</p>
+
+    <p class="eyebrow">AI/ML Practitioner &middot; NLP &middot; Ex-SDE &middot; Assistant Professor, CSE</p>
+
+    <h1 style="display: flex; flex-direction: column; gap: 6px; font-weight: 400; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.15;">
+      <div>SDE in Tokyo turned <em>AI Professor</em>.</div>
+      <div style="font-size: 0.65em; font-family: var(--sans); font-weight: 600; color: #3a3f4a; letter-spacing: -0.01em;">4+ years SDE, 7+ years in AI/ML, NLP Teaching.</div>
+      <div style="font-size: 0.55em; font-family: var(--mono); font-weight: 700; color: var(--amber); letter-spacing: 0.02em; text-transform: uppercase;">IBM Certified in March 2026.</div>
+    </h1>
+
+    <p class="hero-sub" style="margin-top: 20px;">
+      Assistant Professor and AI/ML Practitioner building practical AI/ML and NLP applications, bridging enterprise backend engineering with modern data pipelines.
+      From early IBM NLP work and 4+ years of enterprise Java engineering across Tokyo and India to teaching AI/ML, NLP and Computer Vision.
+      Built six AI/ML portfolio projects in 2026, including RAG applications with live demos, and completed IBM Data Science and IIT Roorkee AI and Deep Learning certifications.
+    </p>
+    
     <div class="hero-links">
       <a class="btn btn-solid" href="mailto:akashchauhan.sejapan@gmail.com">Get in touch</a>
       <a class="btn btn-outline" href="#projects">See the projects</a>
@@ -149,13 +171,36 @@
   </div>
 </header>
 
+<!-- Featured Certification Banner placed immediately after the Hero section -->
+<div class="featured-cert-section">
+  <div class="wrap">
+    <div class="cert-card reveal">
+      <div style="font-family:var(--mono);font-size:11.5px;color:var(--amber);margin-bottom:4px;letter-spacing:0.04em;text-transform:uppercase;">Recent Certification &middot; March 2026</div>
+      <h4>IBM Data Science Professional Certificate</h4>
+      <p>A comprehensive 12-course program mastering end-to-end data pipelines, exploratory analysis, databases, and applied machine learning.</p>
+      <div class="sub-certs-list">
+        <span class="sub-tag">What is Data Science?</span>
+        <span class="sub-tag">Open Source Tools</span>
+        <span class="sub-tag">Data Science Methodology</span>
+        <span class="sub-tag">Python for Data Science &amp; AI</span>
+        <span class="sub-tag">Databases &amp; SQL with Python</span>
+        <span class="sub-tag">Data Analysis with Python</span>
+        <span class="sub-tag">Data Visualization with Python</span>
+        <span class="sub-tag">Machine Learning with Python</span>
+        <span class="sub-tag">Applied Data Science Capstone</span>
+      </div>
+      <a class="cert-link" href="https://coursera.org/share/f8a058eedee78a8e29b2f92525e5405f" target="_blank" rel="noopener">Verify Full Certificate &rarr;</a>
+    </div>
+  </div>
+</div>
+
 <section class="timeline-section">
   <div class="wrap">
     <p class="timeline-label reveal">The Arc</p>
     <div class="timeline">
       <div class="tl-item reveal">
         <div class="tl-date">Jul 2011 — Apr 2012</div>
-        <div class="tl-title">R&amp;D Intern, IBM India</div>
+        <div class="tl-title">R&amp;D Intern Project, IBM India</div>
         <div class="tl-desc">Built NLP algorithms (LCS, Soundex, Edit Distance) for an SMS FAQ retrieval &amp; auto-correction system. Received an IBM Appreciation Award.</div>
       </div>
       <div class="tl-item reveal">
@@ -166,12 +211,12 @@
       <div class="tl-item reveal">
         <div class="tl-date">Nov 2014 — Feb 2017</div>
         <div class="tl-title">Software Engineer, Hikari Tsushin Inc. (Japan)</div>
-        <div class="tl-desc">Java/Spring web applications, Python automation, database systems — three years shipping production software.</div>
+        <div class="tl-desc">Developed and shipped production web applications using Java and Spring; built Python automation and worked with database systems.</div>
       </div>
       <div class="tl-item reveal">
         <div class="tl-date">May 2017 — Dec 2017</div>
-        <div class="tl-title">Backend Engineer, Rakuten.com (Tokyo, Japan)</div>
-        <div class="tl-desc">REST APIs and backend services for the Global Market Service Group, built with Java J2EE and Spring; JUnit testing &amp; mocking, database ownership.</div>
+        <div class="tl-title">Backend Engineer, Rakuten (Tokyo, Japan)</div>
+        <div class="tl-desc">Designed and developed REST APIs and backend services for the Global Market Service Group (markets outside Japan) using Java 8, J2EE, Spring and Hibernate; held database ownership responsibilities; wrote JUnit and Mockito tests.</div>
       </div>
       <div class="tl-item reveal">
         <div class="tl-date">Jan 2018 — Oct 2018</div>
@@ -183,15 +228,20 @@
         <div class="tl-title">Backend Engineer, Broctagon Fintech Group (Noida, India)</div>
         <div class="tl-desc">CRM built on Java 8, Spring Boot, and JPA; RESTful web services, Agile methodology.</div>
       </div>
-      <div class="tl-item reveal">
+      <div class="tl-item now reveal">
         <div class="tl-date">May 2019 — Present</div>
         <div class="tl-title">Assistant Professor, Computer Science &amp; Engineering</div>
-        <div class="tl-desc">Teaching NLP and Computer Vision; mentoring student projects; designing curriculum.</div>
+        <div class="tl-desc">Teaching NLP and Computer Vision; mentoring student projects in machine learning, NLP and web development; built and maintain the Computer Science department website.</div>
       </div>
-      <div class="tl-item now reveal">
-        <div class="tl-date">2026</div>
-        <div class="tl-title">Six AI/ML systems, designed and deployed</div>
-        <div class="tl-desc">RAG pipelines, transformer fine-tuning, classical NLP model comparisons — each live, each documented, each open source. Now looking for a remote AI/ML/NLP Engineer role.</div>
+      <div class="tl-item reveal">
+        <div class="tl-date">March 2026</div>
+        <div class="tl-title">IBM Data Science Professional Certificate</div>
+        <div class="tl-desc">Completed the comprehensive 12-course program mastering end-to-end data pipelines, exploratory analysis, databases, and applied machine learning.</div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">2026 — Present</div>
+        <div class="tl-title">6 Production-Grade RAG &amp; ML Systems Shipped</div>
+        <div class="tl-desc">Designed and deployed six production-grade AI/ML systems as live, open-source web applications with documented architecture and decision trails.</div>
       </div>
     </div>
   </div>
@@ -224,7 +274,7 @@
 <section class="alt" id="projects">
   <div class="wrap">
     <div class="section-head reveal"><span class="section-num">02</span><h2>2026 Projects</h2></div>
-    <p class="lede reveal" style="margin-bottom:28px">Six systems, each with a documented decision trail — what was compared, what was chosen, and why. Not single-model guesses.</p>
+    <p class="lede reveal" style="margin-bottom:28px">Six systems, each with a documented decision trail — what was compared, what was chosen, and why.</p>
 
     <div class="project reveal">
       <div class="project-head">
@@ -234,7 +284,7 @@
           <a href="https://github.com/AkashChauhanSoftEngi/intelligent-multimodal-document-rag-assistant" target="_blank" rel="noopener" class="link-code">GitHub</a>
         </div>
       </div>
-      <p class="desc">Ingests PDF/PPTX and extracts text, tables, and images/charts separately — tables cleaned to Markdown, images captioned via Gemini Vision — then indexed together in FAISS for grounded, page-cited answers. API-first architecture with local fallback for embeddings and table parsing.</p>
+      <p class="desc">Ingests PDF/PPTX and extracts text, tables, and images/charts separately — tables cleaned to Markdown, images captioned via Gemini Vision — then indexed together in FAISS for grounded, page-cited answers.</p>
       <div class="tags"><span class="tag">RAG</span><span class="tag">FAISS</span><span class="tag">Gemini Vision</span><span class="tag">Flask</span></div>
     </div>
 
@@ -257,7 +307,7 @@
           <a href="https://github.com/AkashChauhanSoftEngi/llm-finetuning-with-huggingface" target="_blank" rel="noopener" class="link-code">GitHub</a>
         </div>
       </div>
-      <p class="desc">Fine-tuned T5 on a custom multi-task dataset (summarization, Q&amp;A, classification, paraphrasing) using a unified text-to-text format. Tuned the training pipeline — batch size, gradient accumulation, Adafactor optimizer — to fit inside a consumer laptop's memory.</p>
+      <p class="desc">Fine-tuned T5 on a custom multi-task dataset using a unified text-to-text format. Tuned the training pipeline — batch size, gradient accumulation, Adafactor optimizer — to fit consumer laptop memory.</p>
       <div class="tags"><span class="tag">Transformers</span><span class="tag">Fine-tuning</span><span class="tag">T5</span></div>
     </div>
 
@@ -269,7 +319,7 @@
           <a href="https://github.com/AkashChauhanSoftEngi/intelligent-text-summarization-transformers" target="_blank" rel="noopener" class="link-code">GitHub</a>
         </div>
       </div>
-      <p class="desc">Benchmarked BART vs. T5-Small on ROUGE-1/2/L, inference time, and model size on CNN/DailyMail. Documented a deliberate quality-vs-memory trade-off to fit a 512MB free-tier deployment — shipped T5-Small in production while preserving BART's higher-quality results for reference.</p>
+      <p class="desc">Benchmarked BART vs. T5-Small on ROUGE, inference time, and model size on CNN/DailyMail. Shipped T5-Small in production while preserving BART's higher-quality results for reference.</p>
       <div class="tags"><span class="tag">BART</span><span class="tag">T5</span><span class="tag">ROUGE</span></div>
     </div>
 
@@ -281,7 +331,7 @@
           <a href="https://github.com/AkashChauhanSoftEngi/intelligent-resume-screening-system-nlp-ml" target="_blank" rel="noopener" class="link-code">GitHub</a>
         </div>
       </div>
-      <p class="desc">Compared 3 feature representations (BOW, TF-IDF, Word2Vec) across 4 classifiers — 8 combinations benchmarked before committing. Tuned the winning TF-IDF + Linear SVM pipeline to 70.6% accuracy classifying resumes into 24 job categories.</p>
+      <p class="desc">Compared 3 feature representations across 4 classifiers. Tuned the winning TF-IDF + Linear SVM pipeline to 70.6% accuracy classifying resumes into 24 job categories.</p>
       <div class="tags"><span class="tag">TF-IDF</span><span class="tag">scikit-learn</span><span class="tag">NLTK</span></div>
     </div>
 
@@ -293,7 +343,7 @@
           <a href="https://github.com/AkashChauhanSoftEngi/SpaceX-Falcon9-Landing-Prediction-ML-Project" target="_blank" rel="noopener" class="link-code">GitHub</a>
         </div>
       </div>
-      <p class="desc">End-to-end ML pipeline — API + web-scraped data, EDA, feature engineering, GridSearchCV model selection — predicting booster landing outcomes at 87.5% cross-validated accuracy. Wrapped in CalibratedClassifierCV so confidence scores are honest, not just raw leaf purity.</p>
+      <p class="desc">End-to-end ML pipeline predicting booster landing outcomes at 87.5% cross-validated accuracy, wrapped with CalibratedClassifierCV for honest confidence scores.</p>
       <div class="tags"><span class="tag">scikit-learn</span><span class="tag">GridSearchCV</span><span class="tag">Calibration</span></div>
     </div>
   </div>
@@ -301,8 +351,9 @@
 
 <section id="experience">
   <div class="wrap">
-    <div class="section-head reveal"><span class="section-num">03</span><h2>Background</h2></div>
-    <div class="two-col">
+    <div class="section-head reveal"><span class="section-num">03</span><h2>Background &amp; Credentials</h2></div>
+    
+    <div class="two-col" style="margin-bottom:36px">
       <div class="reveal">
         <h3 style="font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-bottom:14px">Education</h3>
         <div class="list-item">
@@ -319,22 +370,47 @@
         </div>
       </div>
       <div class="reveal">
-        <h3 style="font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-bottom:14px">Certifications &amp; Publication</h3>
+        <h3 style="font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-bottom:14px">Other Credentials</h3>
+        <div class="list-item">
+          <div class="t">
+            <a href="https://www.coursera.org/account/accomplishments/verify/RSLWV5N8NWU3"
+               target="_blank"
+               rel="noopener noreferrer">
+              Neural Networks and Deep Learning
+            </a>
+          </div>
+        </div>
         <div class="list-item">
           <div class="t">Oracle Database 12c: SQL Fundamentals</div>
         </div>
         <div class="list-item">
-          <div class="t">GAIT — Global Assessment of Information Technology</div>
+          <div class="t">GAIT — Global Assessment of IT</div>
         </div>
         <div class="list-item">
-          <div class="t">JLPT-N4, Japanese Language Proficiency</div>
-        </div>
-        <div class="list-item">
-          <div class="t">"Secure Sensor Node with Raspberry Pi"</div>
-          <div class="s">IEEE IMPACT 2013 International Conference</div>
+          <div class="t">JLPT-N4, Japanese Language</div>
         </div>
       </div>
     </div>
+
+    <!-- Selected Research Publications Block -->
+    <div class="reveal" style="border-top:1px solid var(--line);padding-top:28px;">
+      <h3 style="font-family:var(--mono);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-bottom:16px">Selected Research Publications</h3>
+      
+      <div class="publication-card">
+        <div class="pub-title">Deep feature extraction and optimized VGG16-SVM architecture for breast cancer characterization</div>
+        <div class="pub-venue">Discover Computing (Springer Nature Journal), 2025</div>
+      </div>
+
+      <div class="publication-card">
+        <div class="pub-title">From GANs to Transformers: A Comprehensive Survey of Generative AI Architectures, Benchmarks and Applications</div>
+        <div class="pub-venue">International Conference on Advanced Computing and Emerging Technologies, 2025</div>
+      </div>
+
+      <div class="scholar-btn-wrap">
+        <a class="btn-scholar" href="https://scholar.google.com/citations?user=LgKPNDkAAAAJ&hl=en&authuser=4" target="_blank" rel="noopener">Check all papers on Google Scholar &rarr;</a>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -347,13 +423,13 @@
       <a class="btn btn-outline" href="https://www.linkedin.com/in/akash-c-4b7541b0/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-outline" href="https://github.com/AkashChauhanSoftEngi" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <div class="fine">+81 70-1490-1991</div>
+    <div class="fine">+91 95-6010-8904</div>
   </div>
 </footer>
 
 <script>
   (function () {
-    if (!document.documentElement.classList.contains('js-reveal')) return; // progressive enhancement opted out already
+    if (!document.documentElement.classList.contains('js-reveal')) return;
     var items = document.querySelectorAll('.reveal');
     var revealAll = function () { items.forEach(function (el) { el.classList.add('in-view'); }); };
 
@@ -368,10 +444,9 @@
       }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
       items.forEach(function (el) { observer.observe(el); });
     } catch (e) {
-      revealAll(); // observer failed to construct — just show everything
+      revealAll();
     }
 
-    // Belt-and-suspenders: whatever happens, nothing stays hidden forever.
     window.addEventListener('load', function () { setTimeout(revealAll, 1200); });
   })();
 </script>
